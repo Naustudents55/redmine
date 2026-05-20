@@ -1,0 +1,63 @@
+# English strings go here for Rails i18n
+ru:
+  admin_menu_under_construction: "Тех. работы"
+  admin_menu_browsers_restricitons: "Запрещенные браузеры"
+  label_tech_period: "Период тех. работ"
+  field_custom_message: "Сообщение"
+  field_tech_begin_date: "Начало работ"
+  field_tech_end_date: "Окончание работ"
+  field_turned_on: "Режим тех. работ включен"
+  field_notify_about: "Показывать уведомление"
+  field_message_head: "Заголовок сообщения"
+  field_responsible: "Ответственный"
+  label_ask_for: "По возникшим вопросам обращаться к"
+  label_login_to_rm: "Вход"
+  label_preview: "Предпросмотр"
+
+  notice_tech_period_saved: "Период тех. работ сохранен"
+  warning_technical_operations_in_progress: "Технические работы"
+  warning_attention: "Внимание"
+
+  label_dear_colleagues: "Уважаемые коллеги!"
+  information_technical_operations_planing: "На сервере Redmine будут проводиться технические работы!<br> Просим завершить свою деятельность в RM к указанному периоду."
+  information_technical_operations_planing_xmpp: "На сервере Redmine с %{time_start} по %{time_end} будут проводиться технические работы! Просим завершить свою деятельность в RM к указанному периоду."
+  infromation_technical_operations_ends: "Технические работы завершены. Redmine работает в штатном режиме"
+  infromation_technical_operations_emergency: "На сервере Redmine проводятся технические работы, которые продлятся по %{time_end}."
+  infromation_technical_operations_emergency_html: "На сервере Redmine проводятся технические работы, которые продлятся по <strong><nobr>%{time_end}</nobr></strong>"
+
+  settings_text_message: "Текст сообщения"
+  settings_responsible_users: "Ответственные"
+  settings_enable_restrictions: "Включить ограничения для браузеров"
+  button_add_rule: "Добавить правило"
+  field_browser_version: "Версия браузера"
+  label_browsers_conditions: "Отключить поддержку Redmine для следующих версий браузеров"
+  label_not_specified: "Не заданы"
+  field_browser: "Браузер"
+  field_condition: "Условие"
+  warning_unsupported_browser_version: "Вы используете не поддерживаемую версию браузера"
+  label_inform_responsible: "Связь с ответственными:"
+  label_in_case_of_questions_call_for: "В случае вопросов можно обратиться к"
+  error_cant_store_rule_without_version_if_condition: "Нельзя сохранить правило без указания версии, если задано условие"
+  label_any_version: "Любая версия"
+
+  label_rmplus_logo: "Данный плагин разработан командой «RM+». Вы всегда можете найти другие наши плагины на сайте"
+
+  settings_controller_restriction: "Ограничения по контроллеру/экшену"
+  settings_all_controllers: "Все контроллеры"
+  settings_all_actions: "Все экшены"
+
+  label_uc_filters: "Недоступные страницы"
+  label_uc_add_restriction: "Добавить фильтр"
+  label_uc_controller: "Контроллер"
+  label_uc_action: "Метод"
+  label_uc_all: "все"
+  label_uc_restricted_pages: "Блокирование отдельных страниц"
+  label_uc_common_settings: "Общие настройки"
+  info_uc_filters: "Если правила для отдельных страниц не заданы, то будут блокироваться ВСЕ страницы, кроме возможности входа и выхода из системы. Правила не применяются для администраторов Redmine."
+  biggest_regret: "К большому сожалению,"
+  uc_footer_tagline: '<a href="http://rmplus.pro/sistema_upravlenija_organizaciej">«RM+»</a> — cделана с умом, заботой о людях и любовью к профессии.'
+  at_the_moment: 'В данный момент ведутся:'
+  duration_work: 'Работы продлятся еще:'
+  before_the_start_of_work_left: 'Работы начнутся через:'
+  finish_work: 'Технические работы завершены'
+  label_uc_no_time: 'без времени'

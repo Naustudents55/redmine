@@ -1,0 +1,7 @@
+<fieldset class="preview"><legend><%= l(:label_preview) %></legend>
+<% if @notes %>
+  <%= textilizable @notes %>
+<% else %>
+  <%= l(:error_no_object_to_render) %>
+<% end %>
+</fieldset>
