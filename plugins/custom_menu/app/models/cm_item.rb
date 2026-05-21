@@ -12,7 +12,7 @@ class CmItem < ActiveRecord::Base
   validates :menu, presence: true
   validates :menu, inclusion: %w(top_menu account_menu)
 
-  attr_protected :id
+  # attr_protected :id # Deprecated in Rails 4+
 
   scope :visible, lambda { |project|
     project_id = (project.try(:id) || project).to_i

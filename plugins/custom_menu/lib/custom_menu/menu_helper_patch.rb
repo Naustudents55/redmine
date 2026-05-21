@@ -4,6 +4,8 @@ module CustomMenu
       base.send(:include, InstanceMethods)
 
       base.class_eval do
+        alias_method :render_menu_without_custom_menu, :render_menu
+        alias_method :render_menu, :render_menu_with_custom_menu
 
         def render_custom_menu(menu, project=nil)
           menu_items = CmItem.preload(:parent).where(menu: menu.to_s).order("#{CmItem.table_name}.lft").visible(project)
@@ -58,8 +60,6 @@ module CustomMenu
           html << '</ul>'
           html.html_safe
         end
-
-        alias_method_chain :render_menu, :custom_menu
       end
     end
 
