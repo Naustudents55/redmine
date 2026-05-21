@@ -4,8 +4,11 @@ module CustomMenu
       base.send :include, InstanceMethods
 
       base.class_eval do
-        alias_method_chain :javascript_include_tag, :custom_menu
-        alias_method_chain :render_project_jump_box, :custom_menu
+        alias_method :javascript_include_tag_without_custom_menu, :javascript_include_tag
+        alias_method :javascript_include_tag, :javascript_include_tag_with_custom_menu
+        
+        alias_method :render_project_jump_box_without_custom_menu, :render_project_jump_box
+        alias_method :render_project_jump_box, :render_project_jump_box_with_custom_menu
       end
     end
 

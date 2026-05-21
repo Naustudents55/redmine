@@ -22,10 +22,8 @@ Redmine::Plugin.register :custom_menu do
   menu :admin_menu, :cm_menu, { controller: 'cm_menu', action: 'index' }, caption: :label_cm_admin_menu_item
 end
 
-if Redmine::VERSION.to_s >= '3.2.0'
-  unless ApplicationHelper.included_modules.include?(CustomMenu::ApplicationHelperPatch)
-    ApplicationHelper.send :include, CustomMenu::ApplicationHelperPatch
-  end
+unless ApplicationHelper.included_modules.include?(CustomMenu::ApplicationHelperPatch)
+  ApplicationHelper.send :include, CustomMenu::ApplicationHelperPatch
 end
 
 unless Redmine::MenuManager::MenuItem.included_modules.include?(CustomMenu::MenuItemPatch)

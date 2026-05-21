@@ -4,8 +4,11 @@ module CustomMenu
       base.send(:include, InstanceMethods)
 
       base.class_eval do
-        alias_method_chain :caption, :cm
-        alias_method_chain :allowed?, :cm
+        alias_method :caption_without_cm, :caption
+        alias_method :caption, :caption_with_cm
+        
+        alias_method :allowed_without_cm?, :allowed?
+        alias_method :allowed?, :allowed_with_cm?
 
         attr_accessor :cm_skip_blank_checking
       end
